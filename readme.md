@@ -69,6 +69,6 @@ Este projeto está licenciado sob a Licença MIT - veja o arquivo LICENSE para m
 
 O projeto pode ser executado localmente utilizando um servidor backend disponível em:
 
-http://localhost:5000/charadas/random
+https://front-api-charada.vercel.app/
 
 Certifique-se de que o backend esteja em execução para o funcionamento correto da aplicação.

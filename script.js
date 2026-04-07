@@ -14,7 +14,7 @@ buscaCharada()
 async function buscaCharada() {
     try {
 
-        const baseurl = "http://localhost:5000"
+        const baseurl = "https://api-charada-kepf.vercel.app"
         const endPoint = "/charadas/random"
 
         // Impressão no console para verficiação da rota
